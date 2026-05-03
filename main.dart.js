@@ -64907,7 +64907,7 @@ n.toString
 n=A.aZ(n,o,t.w).w
 s=this.c
 s.toString
-s=A.cO(e,A.aS(s).ok.e.Ii(f,20),o)
+s=A.cO(e,A.aS(s).ok.f.Ii(f,20),o)
 r=A.bm(o,28.8,o)
 q=this.c
 q.toString
@@ -64994,7 +64994,7 @@ r=A.aZ(c1,a2,b9).w
 q=$.qk().a
 q===$&&A.d()
 q=q.a.glC()
-q=A.eR(A.hd(A.f([new A.hK(1,a2),A.bm(A.cO(a4,A.t3(a5,B.C,40,B.a0),B.ad),a2,691.2),new A.hK(1,a2)],c0),B.a4,B.ai),a2,a2,r.a.a/q,a2,new A.bx(20,0,20,0),a2)
+q=A.eR(A.hd(A.f([new A.hK(1,a2),A.bm(A.cO(a4,A.t3(a5,B.C,30,B.a0),B.ad),a2,691.2),new A.hK(1,a2)],c0),B.a4,B.ai),a2,a2,r.a.a/q,a2,new A.bx(20,0,20,0),a2)
 r=A.bm(a2,60,a2)
 p=A.ni(A.bm(A.cO(a6,A.t3(a5,B.E,20,B.bo),B.aY),a2,436.8),a2,a2)
 o=A.bm(a2,60,a2)
